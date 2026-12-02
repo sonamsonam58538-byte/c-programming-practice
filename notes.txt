@@ -149,3 +149,134 @@ using namespace std;
 ------------------------------------------------------------------------------------------------------------
 Qes deference between defferent typr of counstructor with code.
 ------------------------------------------------------------------------------------------------------------------
+16 Nov. 2026
+1)  function overloading -is one of the base implimentation of   compile time overloading .
+?////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+2) // Default Parameter _   //
+only change in a return type and nothing else between the two functions is not a valide way of function overloading 
+
+Because
+ Default Parameter- 
+ emplimentation of this 
+ ----------------------------------------------------------------------------------------------------------------------------
+ Compile time polymorphism
+ 1) function overloading( c++) java
+ 2) default parameter (c++)java
+ 3) Operator overloading (c++)
+ -------Function overloading----------
+ Function Overloading is a feature of C++ in which we can define multiple functions with the same name but different parameters.
+#include <iostream>
+using namespace std;
+
+// Function with 2 parameters
+int add(int a, int b)
+{
+    return a + b;
+}
+
+// Function with 3 parameters
+int add(int a, int b, int c)
+{
+    return a + b + c;
+}
+
+int main()
+{
+    cout << "Addition of 2 numbers: " << add(10, 20) << endl;
+
+    cout << "Addition of 3 numbers: " << add(10, 20, 30);
+
+    return 0;
+}
+ | Function | Parameters | Output |
+|---|---|---|
+| add(10, 20)     | 2 parameters | 30 |
+| add(10, 20, 30) | 3 parameters | 60 |
+ ----------------------------------------------------------------
+ Inheritance\
+   when a class can derive some or 
+ all the features of another class . this features of OOPM is called inheheritance . 
+ features of inheritance ---
+ --------------------------------------------------------------------------------------------
+  26/11/26 
+   
+   with the help of C++ code demonstrate the concept of inheritance 
+ and use public specifier 
+
+          |-------------|
+          |  Bank acount|
+          |-------------|
+                 |
+                 |
+                 |
+           |--------------|
+           |Saving Account|
+           |--------------|
+
+==============================================================================================================================
+Inheritance - constuctor & Distruc. of Base & 
+  distructor clalled.
+
+    ====TYPES OF INHRITANCE==========
+               /|\
+        ______/ | \____________________________
+        |       |          |                               |
+        |       |          |                               |
+     simple   multilevle     hierarchical                multiple
+    ________   ________        ________            ________       __________
+    |   A  |   |  A    |       |   A   |           |  A   |       |   B    |
+    |______|   |_______|       |_______|           |______|       |________|
+       /\          /\            /\  /\               /\              /\
+    ____|___   _____|___         /    \                \              /
+    |   B  |   |   B   |     ___/___   \______          \            /
+    |______|   |_______|     |  B   |   |  C  |          \          /
+                  /\         |______|   |______|          \ -------/
+                ___|____                                    |  C   |
+                |  C   |                                    |______|      
+                                                            
+
+Examples of the   difrebnt inheritance 
+ 
+  Single / Simple inheritance |    Multiple inheritance        | hierachical inheritance       |  Multilevel
+  class A{};                  |   class A{};                   |  class A{};                   | class A{};
+  class B:public A{};         |   class B{};                   |  class B :public A{};         | class B :public A{};
+                              |   clas C :public A,public B{}; |   class C:public A,public A{};| class C :public B{};
+                              |                                |                               |
+                              |                                |                               |
+                              |                                |
+                              |
+=============================================================================================================================
+02-dec-2026
+
+
+1Ques . create a c++ program using single inhereitance  with two classes 
+1) rectangle 
+2) quboide 
+2Qes.  create two protected integer let intitialize them via  a parameterise constructor and as a 
+show rectngle method ton print 
+Rectangle[length,breath]
+
+ Quboid inherit publicly from rectangle add a protected integer hight .
+ initialize all three demention using its constructor (Calling the base construvtor) and add show quboid method
+ to print quboid in the form - cuboid[lenght,breath,height] )
+
+ create a two dimention and both the display method 
+       __________________
+       |_RECTANGLE      |
+       |----------------|
+       | lenght         |
+       |   breath       |
+       |----------------|
+       |show rectangle  |
+       |________________|
+              /\
+              |
+              |
+       _______|__________
+       | CUBOID         |
+       |----------------|
+       |  HEIGHT        |
+       |----------------|
+       |SHOW CUBOID()   |
+       |________________|
+

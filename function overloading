@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+void orderCoffee(string type) {
+    cout << "Ordering a cup of " << type << " coffee." << endl;
+}
+void orderCoffee(string type, string sugar) {
+    cout << "Ordering a " << sugar << " oz cup of " << type << " coffee." << endl;
+
+}
+void orderCoffee(string type, string sugar, int quantity) {
+    cout << "Ordering a " << sugar << " oz cup of " << type << " coffee with " << quantity << " shots of milk." << endl;
+}
+int main(){
+    orderCoffee("cappuccino");
+    orderCoffee("Regular","yes");
+    orderCoffee("latte", "3");
+    orderCoffee("americano", "12", 2);
+}

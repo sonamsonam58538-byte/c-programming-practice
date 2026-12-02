@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+void orderCoffee(string type="Regular",string sugar="Yes", int quantity=1) {
+    cout << "Ordering a " << sugar << " oz cup of " << type << " coffee with " << quantity << " shots of milk." << endl;
+}
+int main(){
+    orderCoffee();
+    orderCoffee("cappuccino");
+    orderCoffee("latte", "3");
+    orderCoffee("americano", "12", 2);
+}
