@@ -279,4 +279,37 @@ Rectangle[length,breath]
        |----------------|
        |SHOW CUBOID()   |
        |________________|
+---------------------------------------------------------------------------------------
+Qes . Create two independent base calases with string current time 
+ and fitness trwacek with inrt stress function show streass 
 
+      __________________
+       |  Watch         |         
+       |----------------|
+       | String current |
+       |   time         |
+       |----------------|
+       |showTime()      |
+       |________________|
+              /\
+              |
+               \                                 __________________
+               |                                 |  fitness tracker|         
+               |                                 |----------------|
+               |                                 | String current |
+               |                                 |   time         |
+               |                                 |----------------|
+               |                            |showTime()      |
+               |                                  |________________|
+              /\
+              |
+              |
+       _______|__________
+       |                |
+       |----------------|
+       |          |
+       |----------------|
+       |SHOW |
+       |________________|
+
+       derive the class for both classes that adds same brands and show desh board
