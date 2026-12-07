@@ -313,3 +313,93 @@ Qes . Create two independent base calases with string current time
        |________________|
 
        derive the class for both classes that adds same brands and show desh board
+       -------------------------------------------------------------------------------
+       A derive class can crrieng three modes public protected and private 
+
+        ________________
+       | private:x      |
+       |----------------|
+       |   protected:y  |
+       |----------------|
+       |   public:z     |
+       |________________|
+               /\
+               |
+               |   public(linient) 
+        _______|_________
+       |    protected:y |
+       |----------------|
+       |   public:z     |
+       |----------------|
+       |   
+       |________________|
+        
+         ________________
+       | private:x      |
+       |----------------|
+       |   protected:y  |
+       |----------------|
+       |   public:z     |
+       |________________|
+               /\
+               |
+               |   protected(linient) 
+        _______|_________
+       |    protected:y |
+       |----------------|
+       |   public:z     |
+       |----------------|
+       |   
+       |________________| 
+
+          ________________
+       | private:x      |
+       |----------------|
+       |   protected:y  |
+       |----------------|
+       |   public:z     |
+       |________________|
+               /\
+               |
+               |   private(linient) 
+        _______|_________
+       |    private:y |
+       |----------------|
+       |  private:z     |
+       |----------------|
+       |   
+       |________________| 
+
+
+
+                   ____________________________________________________
+                  | private       |protected          | public        |
+  |---------------|---------------|-------------------|---------------|
+  | private       | Inaccesible   |   Inaccesible     |  Inaccesible  |  -> x
+  |_______________|_______________|___________________|_______________|  
+  | protected     |  private      | protected         |  protected    |  ---->y
+  |_______________|_______________|___________________|_______________|
+  | public        |   protected   |  protected        |  public       | ------>z
+  |_______________|_______________|___________________|_______________|                     
+       /\
+       |
+       |
+    access specifier
+of members of base class
+==============================================================================================================
+multi path inheritnce is create when hierachical inheritance is combine is multiople inheritance 
+[ de deriving from both b and c ]
+this implementation does not taken care this create anticuty act at the class d 
+calss d contains two copy of all the member of class a ,one coming from class Band the athor from class c 
+to avoid this amptipty we hVE TWO SOLUTIONS 
+1) Specifine the exact copy by using scop resulution operator .
+
+======================================================================
+
+    //////////BASE POINTER /////////
+
+but the as this case derive object will be over memory out and the basecouunter does note point anything .
+this practic as recomamnded because a pointer should the anallocated memory .
+th
+this line has the capablity of creating the derive object at the hee which parameter
+at it remains and puschase even in the 

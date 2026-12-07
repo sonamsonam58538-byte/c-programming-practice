@@ -9,7 +9,8 @@ class Rectangle{
     void ShowRectangle(){
         cout<<"Rectangle:["<<length<<","<<breadth<<"] "<<endl;
     }
-// using initiialiser list inable us to keep repeated names between local and member variables .
+/* using initiialiser list inable us to keep
+ repeated names between local and member variables .*/
 
 };
 class Cuboid:public Rectangle{
