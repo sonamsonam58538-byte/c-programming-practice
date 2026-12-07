@@ -405,3 +405,10 @@ this line has the capablity of creating the derive object at the hee which param
 at it remains and puschase even in the 
 
 when an object is dinamaclycreated using new operator it has to be intensnally deleter 
+
+but the problem is that the distructor is ona derive class is not in row becaouse 
+the inheritance compels into the called automatically when the derive object is non dynamacally operator 
+but this does not happend when the object is dynamacally created and distroy 
+ 
+ Solve this problem
+ We should creathe a virtualldistructor at the top most base class of the inheritance tree .
