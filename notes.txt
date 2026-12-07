@@ -403,3 +403,5 @@ this practic as recomamnded because a pointer should the anallocated memory .
 th
 this line has the capablity of creating the derive object at the hee which parameter
 at it remains and puschase even in the 
+
+when an object is dinamaclycreated using new operator it has to be intensnally deleter 
