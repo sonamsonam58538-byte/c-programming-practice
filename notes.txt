@@ -412,3 +412,6 @@ but this does not happend when the object is dynamacally created and distroy
  
  Solve this problem
  We should creathe a virtualldistructor at the top most base class of the inheritance tree .
+ ======================================================================================================================
+
+ virtual function work as a normal but when 
